@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi, I'm Mrinmoy Kundu👋</h1>
 
 <h3 align="center">
   Developer | Full-Stack Engineering | Applied AI
