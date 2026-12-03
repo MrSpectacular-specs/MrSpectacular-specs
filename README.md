@@ -1,41 +1,8 @@
-
-<h1 align="center">Hi, I'm Mrinmoy Kundu👋</h1>
-
-<h3 align="center">
-  Developer | Full-Stack Engineering | Applied AI
-</h3>
+<h1 align="center">MrSpectacular-specs</h1>
 
 <p align="center">
-  Building practical digital products through
-  software engineering, thoughtful design and AI.
+  Second-year B.Tech Computer Science (AI/ML) student at ITM Group of Institutions | Co-lead, Hackathon Club | Designed the problem statements and rule book for MindSprint 2026
 </p>
-
----
-
-## About Me
-
-- 🚀 Building full-stack applications and AI-powered tools.
-- 🧠 Exploring applied AI and intelligent workflows.
-- 💻 Interested in creating useful, well-engineered products.
-- 🌱 Continuously learning and experimenting with new technologies.
-
-## Tech Stack
-
-**Languages**
-
-Python · TypeScript · JavaScript · HTML · CSS
-
-**Frontend**
-
-React · Vite · Tailwind CSS
-
-**Backend & Data**
-
-FastAPI · Express · SQLite
-
-**Tools**
-
-Git · GitHub · Docker
 
 ---
 
@@ -43,44 +10,28 @@ Git · GitHub · Docker
 
 ### 01. Fieldnotes — News Analysis Assistant
 
-A research workspace for source-grounded news analysis,
-claim verification and article comparison.
-
-- Python · FastAPI · React · Docker
-
-[Repository](https://github.com/MrSpectacular-specs/fieldnotes-news-analysis-assistant)
-· [Live Demo](https://fieldnotes-news-analysis-assistant.vercel.app)
+- **Problem:** Extracted claims must remain traceable to their original article text.
+- **Mechanism:** Rejects claims in code unless their verbatim quote is an exact substring of the stored paragraph; rechecks on cache reuse and export.
+- **Measure:** 105 offline unit tests passing.
+- **Stack & links:** FastAPI · SQLAlchemy · React 19 · Vite · Vercel · Railway | [Repository](https://github.com/MrSpectacular-specs/fieldnotes-news-analysis-assistant) · [Live Demo](https://fieldnotes-news-analysis-assistant.vercel.app)
 
 ### 02. CampusLab — Project-Based Learning Platform
 
-An institutional platform connecting students, faculty,
-mentors and academic project workflows.
-
-- React · TypeScript · Express · SQLite
-
-[Repository](https://github.com/MrSpectacular-specs/campus-lab)
-· [Live Demo](https://campus-lab-liard.vercel.app)
+- **Problem:** Student project workflows involve students, faculty and mentors.
+- **Mechanism:** Connects students, faculty, mentors and academic project workflows through an institutional platform.
+- **Measure:** [ADD NUMBER] [ADD METRIC]
+- **Stack & links:** React · TypeScript · Express · SQLite | [Repository](https://github.com/MrSpectacular-specs/campus-lab) · [Live Demo](https://campus-lab-liard.vercel.app)
 
 ### 03. CallSENSE — Speech Emotion Recognition
 
-An experimental local audio analysis prototype
-using emotion2vec+ and FunASR.
-
-- Python · AI/ML · Speech Processing
-
-[Repository](https://github.com/MrSpectacular-specs/CallSENSE-v1)
+- **Problem:** Speech-emotion analysis requires processing audio.
+- **Mechanism:** Performs local audio analysis using emotion2vec+ and FunASR.
+- **Measure:** [ADD NUMBER] [ADD METRIC]
+- **Stack & links:** Python · AI/ML · Speech Processing · emotion2vec+ · FunASR | [Repository](https://github.com/MrSpectacular-specs/CallSENSE-v1)
 
 ---
 
-## Currently Exploring
+## Now
 
-- Applied AI and AI-assisted product development
-- Full-stack application architecture
-- Better software engineering practices
-- Building useful developer tools
-
----
-
-<p align="center">
-  <i>Building, learning, experimenting and improving.</i>
-</p>
+Project: [ADD PROJECT] — [ADD CURRENT TASK].  
+Current blocker: [ADD CURRENT BLOCKER].
