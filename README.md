@@ -2,11 +2,11 @@
 <h1 align="center">Mrinmoy Kundu</h1>
 
 <p align="center">
-  I build web applications and AI tools for text, education, and audio.
+ I build web applications and AI-driven systems across NLP, educational technology, and speech processing.
 </p>
 
 <p align="center">
-  First-year B.Tech Computer Science (AI/ML) student at ITM Group of Institutions 
+  First-year B.Tech student specializing in Artificial Intelligence and Machine Learning at ITM Group of Institutions. 
 </p>
 
 ---
