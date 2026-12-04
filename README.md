@@ -33,4 +33,4 @@
 
 ---
 
-**Contact:** [LinkedIn]([(https://www.linkedin.com/in/mr-spectacular/)]) · [X]([(https://x.com/mrins002)]) · [Email]([kundumrinmoy00@gmail.com])
+**Contact:** [LinkedIn]([https://www.linkedin.com/in/mr-spectacular/]) · [X]([https://x.com/mrins002]) · [Email]([kundumrinmoy00@gmail.com])
